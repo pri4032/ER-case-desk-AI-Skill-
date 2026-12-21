@@ -1,0 +1,23 @@
+Case Type,Sub Type,Severity,Status,Outcome,Shift,Cluster,Source,Role,Yes/No
+Misconduct,Abandonment,Low,Raised,Counselling,Day,North,Manager,HRBP,Y
+Attendance,Abusive behaviour,Medium,Triaged,Extended,Evening,West,Employee,ER Partner,N
+POSH,Data or security breach,High,Investigating,Final warning,Night,South,Ethics line,Central ER,
+Grievance,Digital or online,,Decision,Improved and closed,,East,Quality audit,Business head,
+Performance,Fraud or falsification,,Closed,No case to answer,,International,HRBP,Legal,
+,Habitual lateness,,,Not substantiated,,,Listening session,,
+,Manager behaviour,,,Not upheld,,,,,
+,PIP,,,Partly upheld,,,,,
+,PIP extension,,,Resolved informally,,,,,
+,Pay or rating,,,Role change,,,,,
+,Physical,,,Settled by conciliation,,,,,
+,Policy breach,,,Substantiated: termination,,,,,
+,Productivity shortfall,,,Substantiated: warning,,,,,
+,Quality failures,,,Termination,,,,,
+,Quid pro quo,,,Upheld,,,,,
+,Shift allocation,,,Written warning,,,,,
+,Shift no-show,,,,,,,,
+,Substance at work,,,,,,,,
+,Transport or safety,,,,,,,,
+,Unauthorised absence,,,,,,,,
+,Verbal,,,,,,,,
+,Workload,,,,,,,,

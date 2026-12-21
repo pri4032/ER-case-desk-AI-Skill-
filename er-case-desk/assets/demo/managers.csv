@@ -1,0 +1,82 @@
+Manager ID,Name,Email,Centre ID,Level,ER Training Done
+M001,Shalini Singh,mgr001@example.com,C01,Team Lead,Y
+M002,Amit Das,mgr002@example.com,C01,Team Lead,Y
+M003,Saanvi Iyer,mgr003@example.com,C02,Senior Ops Manager,Y
+M004,Rohan Fernandes,mgr004@example.com,C02,Team Lead,Y
+M005,Harsh Nair,mgr005@example.com,C03,Team Lead,Y
+M006,Maria Singh,mgr006@example.com,C03,Team Lead,N
+M007,Joseph Saxena,mgr007@example.com,C04,Team Lead,Y
+M008,Varun Ahuja,mgr008@example.com,C04,Team Lead,Y
+M009,Tanvi Kapoor,mgr009@example.com,C05,Ops Manager,Y
+M010,Karan Gill,mgr010@example.com,C05,Team Lead,Y
+M011,Sneha Sharma,mgr011@example.com,C05,Ops Manager,Y
+M012,Harsh Rao,mgr012@example.com,C05,Ops Manager,N
+M013,Amit Pandey,mgr013@example.com,C05,Senior Ops Manager,N
+M014,Divya Kapoor,mgr014@example.com,C06,Team Lead,Y
+M015,Riya Iyer,mgr015@example.com,C06,Team Lead,N
+M016,Ritu Joshi,mgr016@example.com,C07,Team Lead,N
+M017,Neha Verma,mgr017@example.com,C07,Team Lead,N
+M018,Farhan Malhotra,mgr018@example.com,C08,Senior Ops Manager,Y
+M019,Arjun Malhotra,mgr019@example.com,C08,Team Lead,Y
+M020,Sai Shah,mgr020@example.com,C09,Team Lead,N
+M021,Myra Khan,mgr021@example.com,C09,Team Lead,N
+M022,Myra Patel,mgr022@example.com,C10,Senior Ops Manager,Y
+M023,Lakshmi Gupta,mgr023@example.com,C10,Ops Manager,N
+M024,Harleen Patel,mgr024@example.com,C11,Senior Ops Manager,Y
+M025,Anika Iyer,mgr025@example.com,C11,Team Lead,Y
+M026,Anika Khan,mgr026@example.com,C11,Team Lead,N
+M027,Shalini Rao,mgr027@example.com,C12,Ops Manager,Y
+M028,Varun Sethi,mgr028@example.com,C12,Team Lead,Y
+M029,Harsh Shah,mgr029@example.com,C13,Senior Ops Manager,Y
+M030,Sai Joshi,mgr030@example.com,C13,Team Lead,N
+M031,Anika Kumar,mgr031@example.com,C14,Team Lead,Y
+M032,Myra Bose,mgr032@example.com,C14,Team Lead,Y
+M033,Simran Saxena,mgr033@example.com,C15,Senior Ops Manager,N
+M034,Meera Shah,mgr034@example.com,C15,Senior Ops Manager,Y
+M035,Manish Saxena,mgr035@example.com,C16,Senior Ops Manager,Y
+M036,Manish Singh,mgr036@example.com,C16,Team Lead,Y
+M037,Ishaan Gill,mgr037@example.com,C16,Team Lead,N
+M038,Maria Kumar,mgr038@example.com,C16,Team Lead,Y
+M039,Arun Iyer,mgr039@example.com,C17,Team Lead,Y
+M040,Kavya Chopra,mgr040@example.com,C17,Team Lead,N
+M041,Zoya Reddy,mgr041@example.com,C18,Team Lead,Y
+M042,Deepak Fernandes,mgr042@example.com,C18,Team Lead,Y
+M043,Aarav Das,mgr043@example.com,C18,Team Lead,N
+M044,Anika Mehta,mgr044@example.com,C18,Ops Manager,N
+M045,Divya Fernandes,mgr045@example.com,C18,Senior Ops Manager,Y
+M046,Ishaan Gupta,mgr046@example.com,C19,Team Lead,N
+M047,Aditya Saxena,mgr047@example.com,C19,Team Lead,N
+M048,Maria Kumar,mgr048@example.com,C19,Ops Manager,Y
+M049,Aditya Rao,mgr049@example.com,C19,Team Lead,Y
+M050,Rahul Iyer,mgr050@example.com,C19,Team Lead,N
+M051,Krishna Bose,mgr051@example.com,C19,Senior Ops Manager,Y
+M052,Lakshmi Pillai,mgr052@example.com,C20,Team Lead,Y
+M053,Ananya Pandey,mgr053@example.com,C20,Team Lead,Y
+M054,Vivaan Mehta,mgr054@example.com,C20,Team Lead,Y
+M055,Manish Ahuja,mgr055@example.com,C20,Team Lead,Y
+M056,Ananya Pandey,mgr056@example.com,C20,Team Lead,Y
+M057,Aditya Ahuja,mgr057@example.com,C21,Ops Manager,Y
+M058,Saanvi Saxena,mgr058@example.com,C21,Ops Manager,Y
+M059,Meera Saxena,mgr059@example.com,C21,Team Lead,Y
+M060,Vivaan Bhatia,mgr060@example.com,C22,Team Lead,Y
+M061,Pooja Reddy,mgr061@example.com,C22,Team Lead,Y
+M062,Rahul Chopra,mgr062@example.com,C23,Senior Ops Manager,Y
+M063,Kavya Saxena,mgr063@example.com,C23,Senior Ops Manager,Y
+M064,Vivaan Singh,mgr064@example.com,C24,Team Lead,Y
+M065,Harleen Reddy,mgr065@example.com,C24,Team Lead,Y
+M066,Arun Fernandes,mgr066@example.com,C25,Team Lead,N
+M067,Neha Fernandes,mgr067@example.com,C25,Senior Ops Manager,N
+M068,Ishaan Khan,mgr068@example.com,C26,Senior Ops Manager,Y
+M069,Anika Verma,mgr069@example.com,C26,Ops Manager,Y
+M070,Sana Sethi,mgr070@example.com,C27,Senior Ops Manager,N
+M071,Amit Pillai,mgr071@example.com,C27,Team Lead,Y
+M072,Nikhil Gupta,mgr072@example.com,C27,Team Lead,N
+M073,Neha Bhatia,mgr073@example.com,C28,Team Lead,N
+M074,Meera Malhotra,mgr074@example.com,C28,Team Lead,N
+M075,Tanvi Das,mgr075@example.com,C29,Ops Manager,N
+M076,Riya Joshi,mgr076@example.com,C29,Team Lead,Y
+M077,Tanvi Bhatia,mgr077@example.com,C30,Ops Manager,N
+M078,Ritu Gill,mgr078@example.com,C30,Team Lead,N
+M079,Gurpreet Rao,mgr079@example.com,C30,Ops Manager,N
+M080,Aarav Rao,mgr080@example.com,C30,Team Lead,Y
+M081,Nikhil Pandey,mgr081@example.com,C30,Senior Ops Manager,N

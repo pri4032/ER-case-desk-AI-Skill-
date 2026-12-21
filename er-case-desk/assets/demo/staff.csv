@@ -1,0 +1,38 @@
+Staff ID,Name,Email,Role,Cluster,Centre ID
+S01,Central ER Lead (demo),er.lead@example.com,Central ER,All,All
+S02,Karan Bhatia,er.analyst@example.com,Central ER,All,All
+S03,Shalini Bose,erp.north@example.com,ER Partner,North,All
+S04,Simran Gill,erp.west@example.com,ER Partner,West,All
+S05,Sana D'Souza,erp.south@example.com,ER Partner,South,All
+S06,Ishaan Nair,erp.east@example.com,ER Partner,East,All
+S07,Pari Gupta,erp.international@example.com,ER Partner,International,All
+S08,Pooja Sharma,hrbp01@example.com,HRBP,North,"C01,C02"
+S09,Harleen Joshi,hrbp02@example.com,HRBP,North,C03
+S10,Pari Patel,hrbp03@example.com,HRBP,North,C04
+S11,Pari Sharma,hrbp04@example.com,HRBP,North,"C05,C06"
+S12,Sai Menon,hrbp05@example.com,HRBP,North,"C07,C08"
+S13,Deepak Verma,hrbp06@example.com,HRBP,West,"C09,C10"
+S14,Pari Gupta,hrbp07@example.com,HRBP,West,C11
+S15,Aditya Ahuja,hrbp08@example.com,HRBP,West,C12
+S16,Pooja Gupta,hrbp09@example.com,HRBP,West,C13
+S17,Imran Nair,hrbp10@example.com,HRBP,West,C14
+S18,Kiara Bhatia,hrbp11@example.com,HRBP,South,C15
+S19,Zoya Iyer,hrbp12@example.com,HRBP,South,C16
+S20,Joseph Kumar,hrbp13@example.com,HRBP,South,C17
+S21,Amit Sethi,hrbp14@example.com,HRBP,South,C18
+S22,Gurpreet Patel,hrbp15@example.com,HRBP,South,C19
+S23,Farhan Nair,hrbp16@example.com,HRBP,South,C20
+S24,Farhan Pandey,hrbp17@example.com,HRBP,South,C21
+S25,Tanvi Iyer,hrbp18@example.com,HRBP,East,"C22,C23"
+S26,Krishna Singh,hrbp19@example.com,HRBP,East,C24
+S27,Manish Fernandes,hrbp20@example.com,HRBP,East,C25
+S28,Rahul Fernandes,hrbp21@example.com,HRBP,International,C26
+S29,Tanvi D'Souza,hrbp22@example.com,HRBP,International,"C27,C28"
+S30,Amit Verma,hrbp23@example.com,HRBP,International,C29
+S31,Kavya Chopra,hrbp24@example.com,HRBP,International,C30
+S32,Rohit Malhotra,bh.north@example.com,Business head,North,All
+S33,Neha Kulkarni,bh.west@example.com,Business head,West,All
+S34,Arjun Reddy,bh.south@example.com,Business head,South,All
+S35,Ritu Das,bh.east@example.com,Business head,East,All
+S36,Daniel Mendes,bh.international@example.com,Business head,International,All
+S37,Legal Counsel (demo),legal@example.com,Legal,All,All

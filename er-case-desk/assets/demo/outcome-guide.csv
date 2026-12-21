@@ -1,0 +1,67 @@
+Key,Case Type,Sub Type,Severity,Acceptable Outcomes,Serious
+Abandonment|Low,Attendance,Abandonment,Low,Counselling;Written warning;Not substantiated;No case to answer,N
+Abandonment|Medium,Attendance,Abandonment,Medium,Written warning;Final warning;Not substantiated;No case to answer,N
+Abandonment|High,Attendance,Abandonment,High,Final warning;Termination;Not substantiated,N
+Habitual lateness|Low,Attendance,Habitual lateness,Low,Counselling;Written warning;Not substantiated;No case to answer,N
+Habitual lateness|Medium,Attendance,Habitual lateness,Medium,Written warning;Final warning;Not substantiated;No case to answer,N
+Habitual lateness|High,Attendance,Habitual lateness,High,Final warning;Termination;Not substantiated,N
+Shift no-show|Low,Attendance,Shift no-show,Low,Counselling;Written warning;Not substantiated;No case to answer,N
+Shift no-show|Medium,Attendance,Shift no-show,Medium,Written warning;Final warning;Not substantiated;No case to answer,N
+Shift no-show|High,Attendance,Shift no-show,High,Final warning;Termination;Not substantiated,N
+Unauthorised absence|Low,Attendance,Unauthorised absence,Low,Counselling;Written warning;Not substantiated;No case to answer,N
+Unauthorised absence|Medium,Attendance,Unauthorised absence,Medium,Written warning;Final warning;Not substantiated;No case to answer,N
+Unauthorised absence|High,Attendance,Unauthorised absence,High,Final warning;Termination;Not substantiated,N
+Manager behaviour|Low,Grievance,Manager behaviour,Low,Upheld;Partly upheld;Not upheld;Resolved informally,N
+Manager behaviour|Medium,Grievance,Manager behaviour,Medium,Upheld;Partly upheld;Not upheld;Resolved informally,N
+Manager behaviour|High,Grievance,Manager behaviour,High,Upheld;Partly upheld;Not upheld,N
+Pay or rating|Low,Grievance,Pay or rating,Low,Upheld;Partly upheld;Not upheld;Resolved informally,N
+Pay or rating|Medium,Grievance,Pay or rating,Medium,Upheld;Partly upheld;Not upheld;Resolved informally,N
+Pay or rating|High,Grievance,Pay or rating,High,Upheld;Partly upheld;Not upheld,N
+Shift allocation|Low,Grievance,Shift allocation,Low,Upheld;Partly upheld;Not upheld;Resolved informally,N
+Shift allocation|Medium,Grievance,Shift allocation,Medium,Upheld;Partly upheld;Not upheld;Resolved informally,N
+Shift allocation|High,Grievance,Shift allocation,High,Upheld;Partly upheld;Not upheld,N
+Transport or safety|Low,Grievance,Transport or safety,Low,Upheld;Partly upheld;Not upheld;Resolved informally,N
+Transport or safety|Medium,Grievance,Transport or safety,Medium,Upheld;Partly upheld;Not upheld;Resolved informally,N
+Transport or safety|High,Grievance,Transport or safety,High,Upheld;Partly upheld;Not upheld,N
+Workload|Low,Grievance,Workload,Low,Upheld;Partly upheld;Not upheld;Resolved informally,N
+Workload|Medium,Grievance,Workload,Medium,Upheld;Partly upheld;Not upheld;Resolved informally,N
+Workload|High,Grievance,Workload,High,Upheld;Partly upheld;Not upheld,N
+Abusive behaviour|Low,Misconduct,Abusive behaviour,Low,Counselling;Written warning;Not substantiated;No case to answer,N
+Abusive behaviour|Medium,Misconduct,Abusive behaviour,Medium,Written warning;Final warning;Not substantiated;No case to answer,N
+Abusive behaviour|High,Misconduct,Abusive behaviour,High,Final warning;Termination;Not substantiated,N
+Data or security breach|Low,Misconduct,Data or security breach,Low,Written warning;Final warning;Not substantiated,Y
+Data or security breach|Medium,Misconduct,Data or security breach,Medium,Final warning;Termination;Not substantiated,Y
+Data or security breach|High,Misconduct,Data or security breach,High,Termination;Not substantiated,Y
+Fraud or falsification|Low,Misconduct,Fraud or falsification,Low,Written warning;Final warning;Not substantiated,Y
+Fraud or falsification|Medium,Misconduct,Fraud or falsification,Medium,Final warning;Termination;Not substantiated,Y
+Fraud or falsification|High,Misconduct,Fraud or falsification,High,Termination;Not substantiated,Y
+Policy breach|Low,Misconduct,Policy breach,Low,Counselling;Written warning;Not substantiated;No case to answer,N
+Policy breach|Medium,Misconduct,Policy breach,Medium,Written warning;Final warning;Not substantiated;No case to answer,N
+Policy breach|High,Misconduct,Policy breach,High,Final warning;Termination;Not substantiated,N
+Substance at work|Low,Misconduct,Substance at work,Low,Written warning;Final warning;Not substantiated,Y
+Substance at work|Medium,Misconduct,Substance at work,Medium,Final warning;Termination;Not substantiated,Y
+Substance at work|High,Misconduct,Substance at work,High,Termination;Not substantiated,Y
+Digital or online|Low,POSH,Digital or online,Low,Substantiated: warning;Settled by conciliation;Not substantiated,N
+Digital or online|Medium,POSH,Digital or online,Medium,Substantiated: warning;Settled by conciliation;Not substantiated,N
+Digital or online|High,POSH,Digital or online,High,Substantiated: termination;Substantiated: warning;Settled by conciliation;Not substantiated,N
+Physical|Low,POSH,Physical,Low,Substantiated: warning;Settled by conciliation;Not substantiated,Y
+Physical|Medium,POSH,Physical,Medium,Substantiated: warning;Settled by conciliation;Not substantiated,Y
+Physical|High,POSH,Physical,High,Substantiated: termination;Substantiated: warning;Settled by conciliation;Not substantiated,Y
+Quid pro quo|Low,POSH,Quid pro quo,Low,Substantiated: warning;Settled by conciliation;Not substantiated,Y
+Quid pro quo|Medium,POSH,Quid pro quo,Medium,Substantiated: warning;Settled by conciliation;Not substantiated,Y
+Quid pro quo|High,POSH,Quid pro quo,High,Substantiated: termination;Substantiated: warning;Settled by conciliation;Not substantiated,Y
+Verbal|Low,POSH,Verbal,Low,Substantiated: warning;Settled by conciliation;Not substantiated,N
+Verbal|Medium,POSH,Verbal,Medium,Substantiated: warning;Settled by conciliation;Not substantiated,N
+Verbal|High,POSH,Verbal,High,Substantiated: termination;Substantiated: warning;Settled by conciliation;Not substantiated,N
+PIP|Low,Performance,PIP,Low,Improved and closed;Extended;Counselling,N
+PIP|Medium,Performance,PIP,Medium,Improved and closed;Extended;Role change,N
+PIP|High,Performance,PIP,High,Extended;Role change;Termination;Improved and closed,N
+PIP extension|Low,Performance,PIP extension,Low,Improved and closed;Extended;Counselling,N
+PIP extension|Medium,Performance,PIP extension,Medium,Improved and closed;Role change;Termination,N
+PIP extension|High,Performance,PIP extension,High,Improved and closed;Role change;Termination,N
+Productivity shortfall|Low,Performance,Productivity shortfall,Low,Improved and closed;Extended;Counselling,N
+Productivity shortfall|Medium,Performance,Productivity shortfall,Medium,Improved and closed;Extended;Role change,N
+Productivity shortfall|High,Performance,Productivity shortfall,High,Extended;Role change;Termination;Improved and closed,N
+Quality failures|Low,Performance,Quality failures,Low,Improved and closed;Extended;Counselling,N
+Quality failures|Medium,Performance,Quality failures,Medium,Improved and closed;Extended;Role change,N
+Quality failures|High,Performance,Quality failures,High,Extended;Role change;Termination;Improved and closed,N

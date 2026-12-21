@@ -1,0 +1,14 @@
+Case Type,Severity,Target Days
+Misconduct,Low,15
+Misconduct,Medium,30
+Misconduct,High,21
+Attendance,Low,15
+Attendance,Medium,30
+Attendance,High,21
+POSH,High,90
+Grievance,Low,15
+Grievance,Medium,30
+Grievance,High,21
+Performance,Low,15
+Performance,Medium,30
+Performance,High,21
